@@ -2,3 +2,5 @@ https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/refs/heads/main/cu
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/refs/heads/main/subs/bundles/hysteria2.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/protocols/hysteria2.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/refs/heads/main/subs/bundles/wireguard.txt
+https://raw.githubusercontent.com/hijacking1/vcc/refs/heads/main/data/working_url/working_hysteria2_urls.txt
+https://raw.githubusercontent.com/hijacking1/vcc/refs/heads/main/data/working_url/working_hysteria_urls.txt
