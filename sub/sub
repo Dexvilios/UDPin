@@ -2094,8 +2094,7 @@ hy2://4959177b-62d7-4d1b-b6a3-eed72c0609c5@138.2.28.145:443?insecure=1&sni=www.b
 hy2://c9819e7a-3be8-4700-9523-8f55943b2f06@47.74.42.113:6588?obfs=salamander&obfs-password=ZDQxZDhjZDk4ZjAwYjIwNA%3D%3D&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Alibaba%20%28US%29%20Te%20%2349%20UDP
 hy2://148097c2-cd69-4015-992f-5939c08b9ab8@150.66.12.23:443?mport=22000-22999#%F0%9F%87%AF%F0%9F%87%B5%20JP%20OPTAGE%20%2350%20UDP
 hy2://b2deaadb-d3da-4cb9-ab65-c1b89fae5aaa@150.230.192.191:30001?insecure=1&sni=tokyo.nodes.lanmaoyun.icu#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Oracle%20%2351%20UDP
-hy2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20CTG%20Server%20Limi%20%2352%20UDP
-hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@134.122.137.141:443?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20CTG%20Server%20Limi%20%2353%20UDP
+hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@134.122.137.141:443?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20CTG%20Server%20Limi%20%2352%20UDP
 hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Scaleway%20SAS%20%231%20UDP
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Amazon.com%20%232%20UDP
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Scaleway%20SAS%20%233%20UDP
