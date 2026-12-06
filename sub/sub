@@ -491,7 +491,7 @@ hysteria2://17cdeb6c-f046-11ee-bdac-f23c93141fad@6adab57e-t53wg0-tdvgqe-2gok.la.
 hysteria2://7a2512b4-09ee-11f0-8d46-f23c9313b177@8b56a93d-t58800-tcm6ys-deip.la.shifen.uk:443?sni=8b56a93d-t58800-tcm6ys-deip.la.shifen.uk#%F0%9F%87%BA%F0%9F%87%B8%20US%20Sharktech%20%23357%20UDP
 wireguard://8MoUyzmoRj9FUPeoip84Afmt6aHhcY%2FDF3h8gsZcVlc%3D@194.180.34.2:51820?publickey=dQL3GTtbIcz8OhVTFpYTQd%2B%2F%2FOcqOYg6LAFOfel2VBw%3D&address=10.2.0.2%2F32%2C2a07%3Ab944%3A%3A2%3A2%2F128&mtu=1420&jc=3&jmin=1&jmax=3&s1=0&s2=0&h1=1&h2=2&h3=3&h4=4&ifp=3&ifps=1-3#%F0%9F%87%BA%F0%9F%87%B8%20US%20NForce%20Entertai%20%23358%20UDP
 wireguard://cIq+3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg=@167.88.60.244:443?address=100.80.234.177%2F32&mtu=1280&presharedkey=N%2FgfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ%3D&publickey=%2Foz2frQv99JveBgmTXW22QXIEulQURK79BW%2Bugk8fCE%3D&reserved=0%2C0%2C0#%F0%9F%87%BA%F0%9F%87%B8%20US%20GTHost%20%23359%20UDP
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20GitHub%20%23360%20UDP
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20Microsoft%20%23360%20UDP
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#%F0%9F%87%AB%F0%9F%87%AE%20FI%20Play2go%20Interna%20%231%20UDP
 hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443/?sni=media.embrofree.org#%F0%9F%87%AB%F0%9F%87%AE%20FI%20Nekobyte%20Intern%20%232%20UDP
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?sni=fi.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE%20FI%20Fzco%20%233%20UDP
