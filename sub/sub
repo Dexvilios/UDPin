@@ -1727,7 +1727,8 @@ hy2://9a714ec6-40b8-4ab6-9e95-05846c812661@114.41.2.71:24231?insecure=1&sni=ddns
 hy2://29ac9b7e-b5ef-42e6-8c11-00441d6af76f@1.162.146.24:51373?insecure=1&sni=hkt.trojan.tel#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Data%20Communicat%20%2322%20UDP
 hy2://9a714ec6-40b8-4ab6-9e95-05846c812661@1.170.221.9:24231?insecure=1&sni=ddns.200566.xyz#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Data%20Communicat%20%2323%20UDP
 hysteria2://a56619e2bed91121eabb97d20be207c3@85.237.207.49:50160?sni=85-237-207-49.liao.kdns.fr&insecure=0&allowInsecure=0#%F0%9F%87%B9%F0%9F%87%BC%20TW%20WAP.AC%20%2324%20UDP
-hy2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Imcloud%20Technol%20%2325%20UDP
+hy2://kmFFq58o-3S3CApfRMdeNjnA@103.246.219.153:443?sni=sky2.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Imcloud%20Technol%20%2325%20UDP
+hy2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Imcloud%20Technol%20%2326%20UDP
 hysteria2://ai8f50xzr51p6qwn@itxa1poj.zibayeman.com:31229?security=tls&obfs=salamander&alpn=h2,http/1.1,h3&obfs-password=3o2w8n0teyh0syjs&insecure=0&sni=itxa1poj.zibayeman.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20The%20Constant%20Co%20%231%20UDP
 hysteria2://capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444/?insecure=1&obfs=salamander&obfs-password=4ZK10qYjPHLxpNwQ&sni=vpn.local#%F0%9F%87%AB%F0%9F%87%B7%20FR%20OVH%20SAS%20%232%20UDP
 hysteria2://cdbba358-d0aa-4177-b21c-a5fa7f3eefa5@dea1.xn--9kq85xcu6b.com:65534/?insecure=1&sni=mirror.dogado.de#%F0%9F%87%AB%F0%9F%87%B7%20FR%20OVH%20SAS%20%233%20UDP
@@ -1965,7 +1966,7 @@ hysteria2://22d891f5-ad85-4824-b0b8-e30cf3d37eb5@els1.mangshe.xyz:2056?insecure=
 hysteria2://2a0099ded5baa93c55823af39229c5b1@185.22.155.81:50160/?sni=185-22-155-81.liao.kdns.fr#%F0%9F%87%B7%F0%9F%87%BA%20RU%20LLC%20Baxet%20%23114%20UDP
 hysteria2://5ca83936-136d-4314-8453-4ba10a86cf60@217.150.197.54:8443/?sni=quic.tyr-agentstvo.tech#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Rostelecom%20%23115%20UDP
 hysteria2://1f31377f-a6bc-461f-9745-be3ed0ff4ecd@newlte.kihsuyhf8jkiugsxb.cfd:6443?sni=newlte.kihsuyhf8jkiugsxb.cfd#%F0%9F%87%B7%F0%9F%87%BA%20RU%20EuroByte%20%23116%20UDP
-hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@185.193.90.31:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%23117%20UDP
+hy2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@185.193.90.31:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%23117%20UDP
 hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?security=tls&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Alibaba%20%28US%29%20Te%20%231%20UDP
 tuic://cd1b0ae0-4010-11ee-953a-f23c9164ca5d:cd1b0ae0-4010-11ee-953a-f23c9164ca5d@104.105.139.38:443?alpn=h3&congestion_control=bbr&sni=de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com&udp_relay_mode=native#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Akamai%20Connecte%20%232%20UDP
 hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443/?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Alibaba%20%28US%29%20Te%20%233%20UDP
