@@ -2001,13 +2001,13 @@ hysteria2://mkL3AfdSZIpTWRB9TcWPn9vywPGN89MRHg3ToRDj@91.196.32.163:443?insecure=
 hysteria2://3ee33979-33eb-4a06-ad97-e2ce9e501597@189.74.106.172:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Khachatryan%20Arm%20%2313%20UDP
 hysteria2://8a066c14-7696-490c-b6a4-c4193f82f70f@84.23.52.100:443?security=tls&sni=84-23-52-100.sslip.io&alpn=h3&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20LLC%20VK%20%2314%20UDP
 hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@45.139.24.119:25443?sni=hy2.u-xo.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Kviktel%20%2315%20UDP
-hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%2316%20UDP
+hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%B7%F0%9F%87%BA%20RU%20It%20Hostline%20Ltd%20%2316%20UDP
 hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@82.148.20.95:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%2317%20UDP
 hysteria2://53bd4322-5b81-4e24-9e8a-1e85ce862ef8@189.74.106.190:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Khachatryan%20Arm%20%2318%20UDP
 hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@81.163.21.45:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%2319%20UDP
 hysteria2://162eff46-8066-4a69-ac3e-ad745ec151fb@46.8.210.33:8444?sni=litelitvalitter.rooferz.surf&obfs=salamander&obfs-password=hCSl41GFUpz9nTMwQr20Kyr7nwUDnXRl#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Kontel%20%2320%20UDP
 hysteria2://c7124b1a-1ca6-4086-8d1b-ba777674e59a@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Khachatryan%20Arm%20%2321%20UDP
-hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@vpn.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%2322%20UDP
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@vpn.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%B7%F0%9F%87%BA%20RU%20It%20Hostline%20Ltd%20%2322%20UDP
 hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@185.193.90.31:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%2323%20UDP
 hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@212.41.10.51:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20JSC%20Selectel%20%2324%20UDP
 hy2://7ab3c77e-8fcc-4848-918f-cae3d4eac794@194.87.118.184:2053?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Jsc%20timeweb%20%2325%20UDP
