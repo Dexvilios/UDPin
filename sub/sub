@@ -395,7 +395,7 @@ wireguard://8MoUyzmoRj9FUPeoip84Afmt6aHhcY%2FDF3h8gsZcVlc%3D@194.180.34.2:51820?
 wireguard://cIq+3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg=@167.88.60.244:443?address=100.80.234.177%2F32&mtu=1280&presharedkey=N%2FgfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ%3D&publickey=%2Foz2frQv99JveBgmTXW22QXIEulQURK79BW%2Bugk8fCE%3D&reserved=0%2C0%2C0#%F0%9F%87%BA%F0%9F%87%B8%20US%20GTHost%20%23356%20UDP
 wireguard://cIq%2B3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg%3D@104.244.210.244:65142?address=100.80.234.177/32&presharedkey=N/gfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ=&reserved=0,0,0&publickey=IMHoX/bhNghQVQB0pYKi14pwJhkOcLevpiMa7Khaz2I=&dns=1.1.1.1,8.8.8.8,208.67.222.222,2606:4700:4700::1111&mtu=1300#%F0%9F%87%BA%F0%9F%87%B8%20US%20Interconnecx%20%23357%20UDP
 hysteria2://GnVqzYNYGYRXNUq8fBOxGsv9pNBdYvKP@204.152.221.177:443?obfs=salamander&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20HostPapa%20%23358%20UDP
-hysteria://github.com/Alvin9999-newpac/fanqiang@198.200.57.142:22335?alpn=h3&downmbps=55&insecure=1&peer=198.200.57.142&upmbps=11#%F0%9F%87%BA%F0%9F%87%B8%20US%20Microsoft%20%23359%20UDP
+hysteria://github.com/Alvin9999-newpac/fanqiang@198.200.57.142:22335?alpn=h3&downmbps=55&insecure=1&peer=198.200.57.142&upmbps=11#%F0%9F%87%BA%F0%9F%87%B8%20US%20GitHub%20%23359%20UDP
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443/?sni=us.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20DE%20Packet%20Star%20Net%20%231%20UDP
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443/?sni=edge1.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20DE%20Packet%20Star%20Net%20%232%20UDP
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443/?sni=proxy.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20DE%20Packet%20Star%20Net%20%233%20UDP
@@ -2250,6 +2250,8 @@ hysteria2://V2rayyngvpn@45.141.148.212:24081?obfs=salamander&obfs-password=V2Ray
 hysteria2://d1gkicdgem3bsoaa@panel.autonetshop.ir:43345?security=tls&obfs=salamander&obfs-password=km9oqmefh2km1i5n&insecure=0&sni=panel.autonetshop.ir#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Netlen%20Internet%20%237%20UDP
 hysteria2://Bia-SiNAVM-SiNAVM-SiNAVM-SiNAVM@sinavm.sinabigo.ir:443?alpn=h3&obfs=salamander&obfs-password=Bia-SiNAVM-Telegram-SiNAVM-@SiNAVM-SiNAVM#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Fiba%20Cloud%20Oper%20%238%20UDP
 hysteria2://dbe172973c29534833c6fae3d706d9e7@91.217.119.51:443?insecure=1&sni=www.bing.com&obfs=salamander&obfs-password=VpnHubMarKeT#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Teknosos%20Bilisi%20%239%20UDP
+hy2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:444?sni=tr-bur-01.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Zenix%20Veri%20Merk%20%2310%20UDP
+hysteria2://2gwalu0gd9ohznsz@tr.trapxan.ir:2098?sni=tr.trapxan.ir&obfs=salamander&obfs-password=7922smqtd5qm70fu#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Netlen%20Internet%20%2311%20UDP
 hysteria2://1f619326-cd93-4d6b-aebe-e0b5f8831d02@nl6.unlockvpn.online:10808?sni=nl6.unlockvpn.online#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Global%20Connecti%20%231%20UDP
 hysteria2://NxiqWfMY5A@193.108.112.6:50163?security=tls&obfs=salamander&obfs-password=Parsashonam&insecure=1#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Baxet%20Group%20%232%20UDP
 hysteria2://224KGDpajJ8B4SYqxtC-lfh2@starlink-cl.251313.xyz:443?sni=www.cloudflare.com#%F0%9F%87%A8%F0%9F%87%B1%20CL%20Oracle%20%231%20UDP
