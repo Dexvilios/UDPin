@@ -4,3 +4,4 @@ https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/p
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/refs/heads/main/subs/bundles/wireguard.txt
 https://raw.githubusercontent.com/hijacking1/vcc/refs/heads/main/data/working_url/working_hysteria2_urls.txt
 https://raw.githubusercontent.com/hijacking1/vcc/refs/heads/main/data/working_url/working_hysteria_urls.txt
+https://raw.githubusercontent.com/rzhy1/11/master/sub/sub_merge_base64.txt
